@@ -1,0 +1,42 @@
+{
+  "start": "18:00",
+  "limit_minutes": 3,
+  "speakers": [
+    {
+      "name": "Ana Ribeiro",
+      "topic": "Bus routes",
+      "minutes": 3,
+      "ready": true
+    },
+    {
+      "name": "Carlos Mota",
+      "topic": "Street lighting",
+      "minutes": 4,
+      "ready": true
+    },
+    {
+      "name": "Beatriz Lima",
+      "topic": "School meals",
+      "minutes": 2,
+      "ready": true
+    },
+    {
+      "name": "Diego Santos",
+      "topic": "Park maintenance",
+      "minutes": 3,
+      "ready": false
+    },
+    {
+      "name": "Elisa Prado",
+      "topic": "Clinic hours",
+      "minutes": 5,
+      "ready": true
+    },
+    {
+      "name": "Fabio Nunes",
+      "topic": "Waste collection",
+      "minutes": 3,
+      "ready": false
+    }
+  ]
+}
