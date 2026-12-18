@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="354" fill="#0a0e14"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f2f6fa">ARA 1555 — Public Hearing Planner</text>
+<text x="36" y="102" font-family="sans-serif" font-size="16" fill="#dbe7f0">Ana Ribeiro</text>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="84" width="380" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="102" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:00–18:03 · Bus routes</text>
+<text x="36" y="146" font-family="sans-serif" font-size="16" fill="#dbe7f0">Carlos Mota</text>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="128" width="380" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="146" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:03–18:07 · Street lig</text>
+<text x="36" y="190" font-family="sans-serif" font-size="16" fill="#dbe7f0">Beatriz Lima</text>
+<rect x="330" y="172" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="172" width="253" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="190" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:07–18:09 · School mea</text>
+<text x="36" y="234" font-family="sans-serif" font-size="16" fill="#dbe7f0">Diego Santos</text>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="216" width="380" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="234" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:09–18:12 · Park maint</text>
+<text x="36" y="278" font-family="sans-serif" font-size="16" fill="#dbe7f0">Elisa Prado</text>
+<rect x="330" y="260" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="260" width="380" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="278" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:12–18:17 · Clinic hou</text>
+<text x="36" y="322" font-family="sans-serif" font-size="16" fill="#dbe7f0">Fabio Nunes</text>
+<rect x="330" y="304" width="380" height="20" rx="10" fill="#ffffff22"/>
+<rect x="330" y="304" width="380" height="20" rx="10" fill="#f59e0b"/>
+<text x="725" y="322" font-family="sans-serif" font-size="15" fill="#a8b6c4">18:17–18:20 · Waste coll</text>
+</svg>
